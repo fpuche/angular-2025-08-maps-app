@@ -1,5 +1,12 @@
 # MapsApp
 
+Levantar el proyecto en Dev
+
+1. Clonar repositorio
+2. Instalar dependencias
+3. Generar `.env` basado en `.env.template`
+4. Ejecutar comando `npm run set-envs`
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.0.
 
 ## Development server
